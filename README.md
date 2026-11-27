@@ -5,10 +5,10 @@
 I build secure, well-documented REST APIs that handle real-world problems, with a focus on clean data modeling and reliable transactions.
 
 ## 🔧 What I work with
-**Backend:** Node.js, Express, REST API design, JWT authentication, role-based access control
-**Database:** PostgreSQL (transactions, migrations, indexing), SQL
-**Tools:** Git/GitHub, Swagger/OpenAPI, Render, Neon, Postman
-**Automation:** n8n, Airtable, webhooks and third-party API integrations
+- **Backend:** Node.js, Express, REST API design, JWT authentication, role-based access control
+- **Database:** PostgreSQL (transactions, migrations, indexing), SQL
+- **Tools:** Git/GitHub, Swagger/OpenAPI, Render, Neon, Postman
+- **Automation:** n8n, Airtable, webhooks and third-party API integrations
 
 ## 🚀 Featured projects
 - **[E-commerce Auth API](https://github.com/Favourewoh/Ecommerce-Project)**: registration, login, email verification, password reset, admin routes, rate limiting. [Live docs](https://ecomm-auth-api-0312.onrender.com/api-docs/#).
